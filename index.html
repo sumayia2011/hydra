@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <!-- Добавленные стили для нижнего блока -->
+    <style>
+      .bottom-subscribe { background:#f5f5f5; padding:18px 0; border-top:4px solid #eee; }
+      .bottom-subscribe .form-control { max-width:320px; display:inline-block; margin-right:8px; }
+      .footer-columns { background:#fff; padding:36px 0; border-top:1px solid #eee; color:#666; }
+      .footer-columns a { color:inherit; text-decoration:none; }
+      .footer-columns .col li { list-style:none; margin-bottom:8px; }
+      .footer-bottom { background:#fafafa; padding:12px 0; border-top:1px solid #eee; font-size:13px; color:#777; }
+      .footer-social svg { width:18px; height:18px; margin-right:8px; vertical-align:middle; }
+      .back-to-top {
+        position:fixed; right:18px; bottom:18px; width:44px; height:44px;
+        background:#6c757d; color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center;
+        box-shadow:0 4px 12px rgba(0,0,0,.15); cursor:pointer; z-index:1050;
+      }
+      .back-to-top:hover { background:#5a6268; }
+    </style>
+  </head>
+  <body>
+    
+    <!-- header -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img width="150px" src="https://images.khaoscontrol.net/wp-content/uploads/2017/06/shopify_logo_black.png" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Главная</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">О нас</a>
+        </li>
+        <!-- dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Мужское
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Костюм</a></li>
+            <li><a class="dropdown-item" href="#">Куртка</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Обувь</a></li>
+          </ul>
+        </li>
+        <!-- dropdown -->
+         <!-- dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Женское
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Костюм</a></li>
+            <li><a class="dropdown-item" href="#">Куртка</a></li> 
+            <li><a class="dropdown-item" href="#">Обувь</a></li>
+          </ul>
+        </li>
+        <!-- dropdown -->
+         <!-- dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Детское
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Костюм</a></li>
+            <li><a class="dropdown-item" href="#">Куртка</a></li> 
+            <li><a class="dropdown-item" href="#">Обувь</a></li>
+          </ul>
+        </li>
+        <!-- dropdown -->
+         <li class="nav-item">
+          <a class="nav-link" href="#">Доставка</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Оплата</a>
+        </li>
+
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Поиск" aria-label="Поиск">
+        <button class="btn btn-outline-success" type="submit">Поиск</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <!-- header -->
+     
+
+    <!-- слайдер -->
+    <div class="container sliderGEnaShopy mt-3">
+     <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="https://outmaxshop.ru/images/Pro-advert_Scene_of_a_man_wearing_a_winter_jacket_in_severe_col_4904dfe8-df7b-4c85-bd40-e6c71e89eccd.png" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h3>Метка первого слайда</h3>
+                <p>Некоторый репрезентативный заполнитель для первого слайда.</p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="https://maxiscomfort.ru/image/cache/catalog/stati/12_21/4-1000x690.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h3>Метка второго слайда</h3>
+                <p>Некоторый репрезентативный заполнитель для второго слайда.</p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="https://content.onliner.by/news/1100x5616/744c2843c67aeb1b642437fad13aa95e.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h3>Метка третьего слайда</h3>
+                <p>Некоторый репрезентативный заполнитель для третьего слайда.</p>
+            </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Предыдущий</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Следующий</span>
+        </button>
+        </div>
+    </div>
+    <!-- слайдер -->
+
+    <!-- То, что актуально в этом сезоне -->
+    <div class="container sezonAct mt-5">
+        <h3>То, что актуально в этом сезоне</h3>
+        <div class="row mt-4">
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon" src="https://cdn-icons-png.flaticon.com/512/3043/3043307.png" alt="">
+                <p>рубашки</p>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon"  src="https://cdn-icons-png.flaticon.com/512/2093/2093764.png" alt="">
+                <p>брюки</p>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon"  src="https://cdn-icons-png.flaticon.com/512/413/413496.png" alt="">
+                <p>жакеты</p>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon"  src="https://cdn-icons-png.flaticon.com/512/619/619673.png" alt="">
+                <p>платья</p>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon"  src="https://cdn-icons-png.flaticon.com/512/5987/5987646.png" alt="">
+                <p>куртки</p>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-4 col-6">
+                <img class="imageSezon"  src="https://cdn-icons-png.flaticon.com/512/2161/2161139.png" alt="">
+                <p>юбки</p>
+            </div>
+            <!--  -->
+        </div>
+    </div>
+    <!-- То, что актуально в этом сезоне -->
+
+    <!-- Рекомендуем -->
+    <div class="recomBlock mt-5">
+        <div class="container">
+            <h3 class="text-center">Рекомендуем</h3>
+            <div class="row mt-5">
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/ca05fe79-b9c7-4fb8-8c4c-fdad91c6829c/600x900" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://s1.fotokto.ru/photo/full/407/4072914.jpg" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://st2.depositphotos.com/1015583/10556/i/950/depositphotos_105568016-stock-photo-stylish-girl-in-short-black.jpg" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://masterpiecer-images.s3.yandex.net/942f271b7dd111eea16a222e7fa838a6:upscaled" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://s.pfst.net/2010.09/30556167129d300d2a84a6a7b8fc2b8645d2e200c0_b.jpg" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="card">
+                        <div class="imgBlock">
+                            <img src="https://img.goodfon.ru/wallpaper/big/1/7f/devushka-cherno-beloe-foto-6503.webp" class="card-img-top" alt="...">
+                        </div>
+                        <div class="card-body"> 
+                            <p class="card-text textRecom">Свитер 354634643634</p>
+                            <p class="fw-bolder priceRecom">1300 сом</p>
+                            <p class="fw-light textRecom">Размеры: <span>S, M, L, XL, XXL</span></p>
+                            <a href="#" class="btn dangerRecom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                                </svg>    
+                                Купить
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </div>
+    </div>
+    <!-- Рекомендуем -->
+
+    <!-- slider block product -->
+    <div class="sliderBlockProduct mt-5">
+        <div class="container">
+            <div class="row">
+                <!--  -->
+                <div class="col-xl-7 col-12">
+                    <div id="carouselExample" class="carousel slide">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <a href="https://google.com" target="_blank">
+                                    <img src="https://wisell.ru/upload/iblock/d3e/v0lnxokj17l3qjkbyx3jk86umcb0iqbu/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%93%D0%9B%D0%90%D0%92%D0%9D%D0%AB%D0%99%20%D0%91%D0%90%D0%9D%D0%9D%D0%95%D0%A0.jpg" class="d-block w-100" alt="...">
+                                </a> 
+                            </div>
+                            <div class="carousel-item">
+                                <a href="https://google.com" target="_blank">
+                                    <img src="https://style-dress.su/wp-content/uploads/2020/07/hello_html_3c871b1a-e1596096285234.jpg" class="d-block w-100" alt="...">
+                                </a> 
+                            </div>
+                            <div class="carousel-item">
+                                <a href="https://google.com" target="_blank">
+                                    <img src="https://ozar.company/users/777/media/module_1422/news_album/1239/df78711035ec2498f839aa9932d5185a.jpg" class="d-block w-100" alt="...">
+                                </a> 
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Предыдущий</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Следующий</span>
+                        </button>
+                        </div>
+                </div>
+                <!--  -->
+                <div class="col-xl-5 col-12 col5BlockGena">
+                    <div class="row">
+                        <div class="col-12 col-xl-12">
+                            <img src="https://s16.stc.all.kpcdn.net/woman/wp-content/uploads/2023/04/modnye-zhenskie-kostyumy-560x420.jpg" class="img-thumbnail" alt="...">
+                        </div>
+                        <!-- col -->
+                         <div class="col-12 col-xl-12">
+                            <img src="https://bishkekvogue.ru/wp-content/uploads/2023/06/webpc-passthru-28.webp" class="img-thumbnail" alt="...">
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </div>
+    </div>
+    <!-- slider block product -->
+
+    <!-- card product man -->
+    <div class="container cardProductMan mt-5">
+        <div class="row">
+            <!-- col -->
+            <div class="col-6 col-xl-3">
+                <div class="card" >
+                    <img src="https://streetwear.com.ua/img/p/mid/189/8031189a.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Заголовок карточки</h5>
+                        <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять основную часть содержимого карты.</p>
+                        <a href="#" class="btn btn-outline-success">Перейти куда-нибудь</a>
+                    </div>
+                </div>
+            </div>
+            <!-- col -->
+             <div class="col-6 col-xl-3">
+                <div class="card" >
+                    <img src="https://streetwear.com.ua/img/p/mid/189/8031189a.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Заголовок карточки</h5>
+                        <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять основную часть содержимого карты.</p>
+                        <a href="#" class="btn btn-outline-success">Перейти куда-нибудь</a>
+                    </div>
+                </div>
+            </div>
+            <!-- col -->
+             <div class="col-6 col-xl-3">
+                <div class="card">
+                    <img src="https://streetwear.com.ua/img/p/mid/189/8031189a.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Заголовок карточки</h5>
+                        <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять основную часть содержимого карты.</p>
+                        <a href="#" class="btn btn-outline-success">Перейти куда-нибудь</a>
+                    </div>
+                </div>
+            </div>
+            <!-- col -->
+             <div class="col-6 col-xl-3">
+                <div class="card" >
+                    <img src="https://streetwear.com.ua/img/p/mid/189/8031189a.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Заголовок карточки</h5>
+                        <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять основную часть содержимого карты.</p>
+                        <a href="#" class="btn btn-outline-success">Перейти куда-нибудь</a>
+                    </div>
+                </div>
+            </div>
+            <!-- col -->
+        </div>
+    </div>
+    <!-- card product man -->
+
+    <!-- вопросы ответы -->
+    <div class="container mt-5">
+        <h2 class="text-center text-uppercase">вопросы ответы </h2>
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                Есть ли доставка по областям
+            </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+                <h3>ДОСТАВКА ПО ГОРОДУ БИШКЕК:</h3>
+                <p>Регулярная доставка</p>
+                <p>При наличии вашего заказа в магазине, доставка выполняется в течение 24 часов с момента оформления заказа по телефону или онлайн.</p>
+                <p>Стоимость регулярной доставки от 120 cом. При заказе товаров на сумму выше 3000 сом доставка бесплатная.</p>
+
+                
+
+                <h3>ОБМЕН и ВОЗВРАТ ТОВАРА</h3>
+                <p>Возврат и обмен товара возможен только при одновременном соблюдении покупателем следующих условиях:</p>
+
+                <p>1. В течении 14 дней с момента получения товара, не считая дня покупки товара.
+                2. Сохранении внешнего вида товара. Речь идет о том, что товар не должен был быть в употреблении. На товаре должны быть сохранены все бирки и ярлыки.
+                3. Сохранении потребительских свойств товара.
+                4. Товарный чек, подтверждающий факт приобретения товара.</p>
+            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                Элемент аккордеона #2
+            </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item's accordion body. Let's imagine this being filled with some actual content.</div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                Элемент аккордеона #3
+            </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item's accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- вопросы ответы -->
+
+    <!-- подписка -->
+		<div class="bottom-subscribe">
+			<div class="container d-flex justify-content-center align-items-center">
+				<span class="me-3">Подпишитесь сейчас и получайте скидки</span>
+				<form class="d-flex align-items-center" onsubmit="event.preventDefault(); alert('Спасибо за подписку');">
+					<input type="text" class="form-control" placeholder="Имя" aria-label="Имя">
+					<input type="email" class="form-control ms-2" placeholder="E-mail" aria-label="E-mail">
+					<button class="btn btn-outline-secondary ms-2" type="submit" aria-label="Отправить">
+						<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-send" viewBox="0 0 16 16">
+							<path d="M15.964.686a.5.5 0 0 0-.566-.11L.5 7.01v2.98l4.58-1.6L15.964.686zM6.5 8.5l6.25-2.187L6.5 4v4.5z"/>
+						</svg>
+					</button>
+				</form>
+			</div>
+		</div>
+
+		<!-- колонки футера -->
+		<div class="footer-columns">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-6">
+						<h6>НАШИ КОНТАКТЫ</h6>
+						<ul>
+							<li>+996 (555) 48-65-57</li>
+							<li>Московская 58 / Ибраимова</li>
+							<li><a href="mailto:rus700997@gmail.com">rus700997@gmail.com</a></li>
+						</ul>
+					</div>
+					<div class="col-md-3 col-6">
+						<h6>КАТАЛОГ</h6>
+						<ul>
+							<li><a href="#">Новинки</a></li>
+							<li><a href="#">Женская одежда</a></li>
+							<li><a href="#">Мужская одежда</a></li>
+							<li><a href="#">Большие размеры</a></li>
+						</ul>
+					</div>
+					<div class="col-md-3 col-6">
+						<h6>ПОКУПАТЕЛЯМ</h6>
+						<ul>
+							<li><a href="#">О компании</a></li>
+							<li><a href="#">Доставка и оплата</a></li>
+							<li><a href="#">Таблица размеров</a></li>
+						</ul>
+					</div>
+					<div class="col-md-3 col-6">
+						<h6>СПОСОБЫ ОПЛАТЫ</h6>
+						<p>Вы можете оплатить покупку наличными при получении или выбрать другой способ оплаты.</p>
+						<!-- условные иконки оплаты -->
+						<div class="d-flex align-items-center">
+							<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_2014.svg" alt="visa" style="height:20px;margin-right:8px;">
+							<img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="mc" style="height:20px;">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- нижняя полоса -->
+		<div class="footer-bottom">
+			<div class="container d-flex justify-content-between align-items-center">
+				<div>© 2012-2025 | Разработка сайта ART-GROUP</div>
+				<div class="footer-social">
+					<a href="#" aria-label="vk"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.411 2.945 8.162 7 9.498V14h-2v-2.5h2V9.5c0-2 1.2-3.1 3-3.1.866 0 1.776.157 1.776.157V9h-1.013c-1 0-1.31.621-1.31 1.255V11.5H17l-.32 2.5h-2.255V21.5c4.055-1.336 7-5.087 7-9.5 0-5.523-4.477-10-10-10z"/></svg></a>
+					<a href="#" aria-label="facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.5 9.9v-7h-2.2V12h2.2V9.9c0-2.2 1.3-3.4 3.3-3.4.95 0 1.9.17 1.9.17v2.08h-1.06c-1.04 0-1.36.64-1.36 1.3V12h2.32l-.37 2.9H13.7v7A10 10 0 0022 12z"/></svg></a>
+					<!-- добавьте нужные соц-иконки -->
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<div class="back-to-top" id="backToTop" title="Вверх">
+		<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-chevron-up" viewBox="0 0 16 16">
+		  <path fill-rule="evenodd" d="M8 4.5l4 4-.708.708L8 5.915 4.708 9.208 4 8.5l4-4z"/>
+		</svg>
+	</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
